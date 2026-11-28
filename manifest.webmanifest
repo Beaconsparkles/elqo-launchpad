@@ -1,0 +1,9 @@
+{
+  "name": "Elqo Launchpad",
+  "short_name": "Elqo",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f6f7fb",
+  "theme_color": "#101a35",
+  "description": "Discover, download and publish apps."
+}
