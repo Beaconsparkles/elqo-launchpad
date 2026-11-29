@@ -9,6 +9,7 @@
   <title>Elqo Launchpad — Discover what’s next</title>
   <script type="module" crossorigin src="./index-356pZpdi.js"></script>
   <link rel="stylesheet" crossorigin href="./index-BQYYfAkG.css">
+<style>.elqo-google-login{margin:16px 0}.elqo-google-login button{width:100%;min-height:46px;background:#fff;color:#202124;border:1px solid #dadce0;border-radius:10px;font-weight:700;font-size:15px;cursor:pointer}.elqo-google-login p{font-size:12px;line-height:1.4;opacity:.75;margin:8px 0}.elqo-google-divider{display:block;text-align:center;opacity:.7;font-size:12px;margin:12px 0}</style>
 </head>
 <body>
   <header class="topbar">
@@ -69,6 +70,7 @@
   <dialog id="authDialog" class="modal">
     <form method="dialog"><button class="modal-close" aria-label="Close" type="submit">×</button></form>
     <span class="eyebrow">WELCOME TO ELQO</span><h2 id="authTitle">Sign in</h2><p class="muted" id="authDescription">Sign in to manage your account and submissions.</p>
+    <div class="elqo-google-login"><button type="button" id="elqoGoogleLogin" aria-label="Continue with Google">Continue with Google</button><p>Sign in or create an account with Google.</p><span class="elqo-google-divider">or use email</span></div>
     <form id="authForm" class="stack">
       <label>Email address<input type="email" id="authEmail" required autocomplete="email" /></label>
       <label>Password<input type="password" id="authPassword" required minlength="6" autocomplete="current-password" /></label>
@@ -80,5 +82,6 @@
   </dialog>
   <dialog id="appDialog" class="modal wide-modal"><form method="dialog"><button class="modal-close" aria-label="Close" type="submit">×</button></form><div id="appDetails"></div></dialog>
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script>document.addEventListener('DOMContentLoaded',function(){var b=document.getElementById('elqoGoogleLogin');if(!b)return;b.addEventListener('click',function(){var u=new URL('https://vqzdcuwpenlggqxkywvf.supabase.co/auth/v1/authorize');u.searchParams.set('provider','google');u.searchParams.set('redirect_to','https://beaconsparkles.github.io/elqo-launchpad/');window.location.assign(u.toString());});});</script>
 </body>
 </html>
